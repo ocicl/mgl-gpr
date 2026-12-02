@@ -6,7 +6,7 @@ constants) and Differential Evolution.
 
 |---------+--------------------------------------------|
 | source  | git:https://github.com/melisgl/mgl-gpr.git |
-| commit  | 011654d                                    |
+| commit  | ac7131b                                    |
 | systems | mgl-gpr                                    |
 |---------+--------------------------------------------|
    
